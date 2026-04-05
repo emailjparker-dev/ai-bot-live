@@ -1,0 +1,8 @@
+{
+"name": "ai-bot-v41-pro",
+"version": "1.0.0",
+"main": "bot-test.js",
+"scripts": {
+"start": "node bot-test.js"
+}
+}
